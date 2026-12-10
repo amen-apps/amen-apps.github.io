@@ -1,16 +1,18 @@
-# Personal Developer & MIS Portfolio (GitHub Pages)
+# This .gitignore is appropriate for repositories deployed to GitHub Pages and using
+# a Gemfile as specified at https://github.com/github/pages-gem#conventional
 
-موقع تعريفي (Portfolio) عصري وسريع مصمم للاستضافة المباشرة على **GitHub Pages** دون الحاجة لأي أدوات بناء (Static HTML/CSS/JS).
+# Basic Jekyll gitignores (synchronize to Jekyll.gitignore)
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
 
-## المميزات
-- تصميم عصري متجاوب (Dark / Light Mode) يدعم العربية (RTL) والمصطلحات التقنية.
-- **اختصارات سريعة للزوار (Quick Shortcuts)** للوصول المباشر لحساباتك وأدواتك وصفحة الروابط البديلة (`mirror.html`).
-- **جلب تلقائي للمستودعات (GitHub Repositories)** والإحصائيات عبر GitHub REST API بمجرد وضع اسم المستخدم الخاص بك.
-- قسم مخصص لـ **نظم المعلومات الإدارية (جامعة الموصل)** ولغات البرمجة وقواعد البيانات (**Python, C, C++, Lua, PHP, Visual Basic, SQL**).
-- سجل **الإنجازات والتقدم** مع إمكانية التعديل السهل من ملف إعدادات واحد (`js/config.js`).
+# Additional Ruby/bundler ignore for when you run: bundle install
+/vendor
 
-## طريقة التخصيص والنشر على GitHub Pages
-1. افتح الملف `js/config.js` وعدّل البيانات (الاسم، اسم مستخدم GitHub، روابط التواصل، والإنجازات).
-2. أنشئ مستودعاً جديداً على GitHub باسم `username.github.io` (استبدل `username` باسم حسابك).
-3. ارفع جميع الملفات إلى المستودع.
-4. من إعدادات المستودع **Settings > Pages**، اختر فرع `main` ثم اضغط **Save**.
+# Specific ignore for GitHub Pages
+# GitHub Pages will always use its own deployed version of pages-gem
+# This means GitHub Pages will NOT use your Gemfile.lock and therefore it is
+# counterproductive to check this file into the repository.
+# Details at https://github.com/github/pages-gem/issues/768
+Gemfile.lock
